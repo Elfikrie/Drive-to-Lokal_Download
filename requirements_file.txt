@@ -1,0 +1,15 @@
+# Paket utama untuk mengunduh folder & file dari Google Drive
+gdown>=5.2.0
+
+# Dependensi jaringan & HTTP request
+requests>=2.31.0
+urllib3>=2.0.0
+PySocks>=1.7.1
+
+# Parsing halaman HTML Google Drive & manajemen antrean unduhan
+beautifulsoup4>=4.12.0
+tqdm>=4.66.0
+filelock>=3.13.0
+
+# Utilitas sistem & path (opsional, untuk kompatibilitas)
+six>=1.16.0
